@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>케어셀라 에코어스노우 유황비누 상세페이지</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Noto Sans KR', sans-serif; overflow-x: hidden; }
+        .gradient-bg { background: linear-gradient(180deg, #FFF9E6 0%, #FFFFFF 100%); }
+        .sulfur-yellow { color: #F59E0B; }
+        .bg-sulfur { background-color: #F59E0B; }
+        .fade-in { animation: fadeIn 1.5s ease-out; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        .img-zoom:hover { transform: scale(1.02); transition: transform 0.5s ease; }
+        .tab-content { display: none; }
+        .tab-content.active { display: block; animation: fadeIn 0.5s ease-in-out; }
+        .tab-btn.active { background-color: #F59E0B; color: white; border-color: #F59E0B; }
+        .btn-glow { animation: glow 2s infinite; }
+        @keyframes glow { 0% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.4); } 70% { box-shadow: 0 0 0 15px rgba(245, 158, 11, 0); } 100% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0); } }
+        
+        /* 모바일 대응 미세 조정 */
+        @media (max-width: 768px) {
+            .mobile-text-tight { letter-spacing: -0.05em; line-height: 1.2; }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Section 1: Intro (Morning Ritual) -->
+    <section class="relative min-h-screen flex flex-col items-center justify-center text-center px-4 md:px-6 gradient-bg py-12 md:py-20">
+        <div class="fade-in max-w-4xl w-full">
+            <span class="text-xs md:text-sm tracking-widest text-gray-500 mb-3 md:mb-4 block font-bold uppercase">Premium Handmade Morning Ritual</span>
+            <h1 class="text-3xl md:text-6xl font-bold leading-tight mb-6 md:mb-8 mobile-text-tight">
+                비누 하나 바꿨을 뿐인데,<br class="hidden md:block">
+                우리 아이 <span class="sulfur-yellow">피부가 웃기</span> 시작했습니다.
+            </h1>
+            
+            <div class="relative inline-block mb-6 md:mb-8 w-full max-w-2xl">
+                <img src="images/유황비누모델사진.jpg" alt="유황비누 모델 컷" class="rounded-2xl md:rounded-3xl shadow-xl w-full img-zoom">
+                <div class="absolute -bottom-4 -right-4 hidden md:block">
+                    <img src="images/유황비누욕실사진.jpg" alt="유황비누 제품 컷" class="w-48 lg:w-64 rounded-2xl shadow-xl border-4 border-white">
+                </div>
+            </div>
+            
+            <!-- Top Buy Button Area -->
+            <div class="mt-6 md:mt-8 mb-8 md:mb-12 px-2">
+                <div class="flex flex-col md:flex-row items-center justify-center gap-2 md:gap-4 mb-5">
+                    <div class="flex items-center gap-2">
+                        <span class="text-gray-400 line-through text-base md:text-lg">소비자가 29,000원</span>
+                        <span class="bg-red-500 text-white text-[10px] md:text-xs px-2 py-0.5 rounded font-bold uppercase">34% OFF</span>
+                    </div>
+                    <span class="text-xl md:text-2xl font-bold text-gray-900">회원가 <span class="sulfur-yellow italic">19,000원</span></span>
+                </div>
+                <a href="https://vcshop.gcoop.com/kr/nonMemberOrder?no=1134&signature=caeb5f037cfb5d9331126fd652a98bb21b3a36b6cfb816791054bbd190f965e1" target="_blank" class="inline-block w-full md:w-auto bg-sulfur text-white px-10 md:px-12 py-4 md:py-5 rounded-full text-lg md:text-xl font-bold btn-glow transition-all hover:scale-105 active:scale-95 shadow-xl">
+                    지금 바로 구매하기
+                </a>
+            </div>
+
+            <p class="text-base md:text-xl text-gray-600 leading-relaxed">
+                2억 5천만 년의 신비, 히말라야 천연 유황이 담긴<br>
+                <span class="font-bold text-gray-800">30일 숙성의 미학</span>
+            </p>
+        </div>
+    </section>
+
+    <!-- Section 2: Problem & Solution -->
+    <section class="py-16 md:py-24 bg-white px-5 md:px-6 border-t border-gray-100">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-2xl md:text-3xl font-bold mb-12 md:mb-16 leading-snug">화학 성분으로 가득한 클렌징,<br>피부는 비명을 지르고 있습니다.</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-8 mb-12 md:mb-16 text-center">
+                <div class="p-6 md:p-8 bg-amber-50 rounded-2xl">
+                    <p class="font-bold text-lg mb-2">건조함과 가려움</p>
+                    <p class="text-sm text-gray-500 leading-relaxed">당김 현상은 피부 장벽이 무너졌다는 신호입니다.</p>
+                </div>
+                <div class="p-6 md:p-8 bg-amber-50 rounded-2xl">
+                    <p class="font-bold text-lg mb-2">예민한 트러블</p>
+                    <p class="text-sm text-gray-500 leading-relaxed">아이들의 약한 피부는 작은 자극에도 쉽게 붉어집니다.</p>
+                </div>
+                <div class="p-6 md:p-8 bg-amber-50 rounded-2xl">
+                    <p class="font-bold text-lg mb-2">각질의 악순환</p>
+                    <p class="text-sm text-gray-500 leading-relaxed">인위적인 각질 제거는 오히려 피부를 더 예민하게 만듭니다.</p>
+                </div>
+            </div>
+            <p class="text-xl md:text-2xl font-bold sulfur-yellow italic">"자극 없이, 자연의 힘으로 되돌리세요."</p>
+        </div>
+    </section>
+
+    <!-- Section 3: USP 1 - Himalaya Sulfur -->
+    <section class="py-16 md:py-24 px-5 md:px-6 bg-amber-50 overflow-hidden text-center md:text-left">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-8 md:gap-12">
+            <div class="w-full md:w-1/2">
+                <img src="images/히말라야유황비누.jpg" alt="히말라야 유황과 제품" class="rounded-2xl md:rounded-3xl shadow-xl w-full img-zoom">
+            </div>
+            <div class="w-full md:w-1/2">
+                <span class="text-sulfur-yellow font-bold tracking-tighter uppercase mb-3 md:mb-4 block">USP 01. Himalaya Power</span>
+                <h2 class="text-3xl md:text-4xl font-bold leading-tight mb-5 md:mb-6">
+                    인공 유황이 아닙니다.<br>
+                    <span class="sulfur-yellow">진짜 히말라야</span>의 정수를 담았습니다.
+                </h2>
+                <p class="text-sm md:text-base text-gray-600 leading-relaxed mb-6 md:mb-8">
+                    2억 5천만 년 전 바다가 융기되어 만들어진 히말라야 암염. 고온 고압으로 응축된 자연 유래 유황 100ppm이 피부 스스로의 힘을 길러줍니다.
+                </p>
+                <div class="grid grid-cols-2 gap-3 md:gap-4">
+                    <div class="bg-white p-4 rounded-xl shadow-sm">
+                        <p class="font-bold text-xs md:text-sm">천연 유황 100ppm</p>
+                        <p class="text-[10px] md:text-xs text-gray-400">자연 성분 농도</p>
+                    </div>
+                    <div class="bg-white p-4 rounded-xl shadow-sm">
+                        <p class="font-bold text-xs md:text-sm">펜타티온산 형성</p>
+                        <p class="text-[10px] md:text-xs text-gray-400">부드러운 살균 작용</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: USP 2 - CP Process & Rich Foam -->
+    <section class="py-16 md:py-24 px-5 md:px-6 bg-white text-center md:text-left">
+        <div class="max-w-6xl mx-auto flex flex-col-reverse md:flex-row items-center gap-8 md:gap-12">
+            <div class="w-full md:w-1/2">
+                <span class="text-sulfur-yellow font-bold tracking-tighter uppercase mb-3 md:mb-4 block">USP 02. Slow & Rich</span>
+                <h2 class="text-3xl md:text-4xl font-bold leading-tight mb-5 md:mb-6">
+                    생크림처럼 쫀쫀하게,<br>
+                    <span class="sulfur-yellow">30일 숙성</span>이 만든 풍성한 거품
+                </h2>
+                <p class="text-sm md:text-base text-gray-600 leading-relaxed mb-6 md:mb-8">
+                    저온 숙성(Cold Process) 공법은 기다림의 미학입니다. 식물성 오일의 영양을 보존하면서도 세안 시 피부 마찰을 최소화하는 조밀하고 풍성한 거품을 완성했습니다.
+                </p>
+                <img src="images/풍부한거품사진.jpg" alt="풍부한 거품" class="rounded-2xl shadow-lg w-full mb-4">
+            </div>
+            <div class="w-full md:w-1/2 w-full">
+                <div class="p-6 md:p-8 bg-gray-50 rounded-2xl md:rounded-3xl border border-gray-100 text-left">
+                    <h4 class="font-bold text-lg md:text-xl mb-4 text-center md:text-left">CP 비누만의 차이</h4>
+                    <ul class="space-y-3 md:space-y-4 text-sm md:text-base text-gray-600">
+                        <li class="flex items-start"><span class="w-2 h-2 bg-yellow-400 rounded-full mt-2 mr-3 flex-shrink-0"></span>천연 글리세린 보존으로 세안 후 촉촉함 유지</li>
+                        <li class="flex items-start"><span class="w-2 h-2 bg-yellow-400 rounded-full mt-2 mr-3 flex-shrink-0"></span>화학 계면활성제 없는 순수 비누화 반응</li>
+                        <li class="flex items-start"><span class="w-2 h-2 bg-yellow-400 rounded-full mt-2 mr-3 flex-shrink-0"></span>4주 이상의 안정화 단계로 자극 최소화</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Upgrade Component (Hyaluronic Acid) -->
+    <section class="py-16 md:py-24 px-5 md:px-6 bg-blue-50 border-y border-blue-100 text-center">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-2xl md:text-3xl font-bold mb-8 md:mb-12 leading-snug">기존 유황비누를 넘어선<br><span class="text-blue-600">보습의 완성</span></h2>
+            <div class="w-full mb-10 md:mb-12">
+                <img src="images/하이드록시에시드히알우론산.jpg" alt="히알루론산 업그레이드 정보" class="rounded-2xl md:rounded-3xl shadow-xl mx-auto img-zoom w-full max-w-2xl">
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
+                <div class="bg-white p-6 md:p-8 rounded-2xl md:rounded-3xl shadow-sm text-center">
+                    <h3 class="text-lg md:text-xl font-bold mb-4">요구르트 추출물</h3>
+                    <img src="images/요구르트추출물피부효능.jpg" alt="요구르트 추출물 효능" class="rounded-xl mb-4 w-full">
+                    <p class="text-gray-600 text-xs md:text-sm leading-relaxed">비피더스균과 AHA 성분이 무너진 피부 장벽을 세우고 수분을 보유한 탄탄한 피부로 가꿔줍니다.</p>
+                </div>
+                <div class="flex flex-col justify-center text-left space-y-4 md:space-y-6">
+                    <div class="flex items-center p-5 md:p-6 bg-white rounded-2xl shadow-sm">
+                        <div class="text-2xl md:text-3xl mr-4 md:mr-6">💧</div>
+                        <div>
+                            <p class="font-bold text-sm md:text-base">히알루론산 4,750ppm 추가</p>
+                            <p class="text-[10px] md:text-sm text-gray-500 leading-tight">세안 중 수분 소실을 방어하는 강력 보습</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center p-5 md:p-6 bg-white rounded-2xl shadow-sm">
+                        <div class="text-2xl md:text-3xl mr-4 md:mr-6">✨</div>
+                        <div>
+                            <p class="font-bold text-sm md:text-base">미백 & 진정 시너지</p>
+                            <p class="text-[10px] md:text-sm text-gray-500 leading-tight">요구르트 비타민으로 맑아지는 안색</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: How to use -->
+    <section class="py-16 md:py-24 px-5 md:px-6 bg-white text-center">
+        <div class="max-w-4xl mx-auto">
+            <h3 class="text-xl md:text-2xl font-bold mb-8 md:mb-10">피부를 살리는 올바른 세안법</h3>
+            <img src="images/제품사용방법.jpg" alt="제품 사용 방법" class="w-full rounded-2xl md:rounded-3xl shadow-md">
+        </div>
+    </section>
+
+    <!-- Section 7: Quality & Trust -->
+    <section class="py-16 md:py-24 bg-gray-50 px-5 md:px-6 text-center">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-2xl md:text-3xl font-bold mb-12 md:mb-16 leading-snug">타협하지 않는 품질,<br class="md:hidden"> 글로벌 인증으로 증명합니다.</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
+                <div class="bg-white p-3 md:p-4 rounded-2xl shadow-sm">
+                    <img src="images/더마테스트 인증.jpg" alt="더마테스트 인증" class="w-full rounded-xl">
+                    <p class="text-center mt-3 md:mt-4 font-bold text-sm md:text-base">더마테스트 Excellent 등급</p>
+                </div>
+                <div class="bg-white p-3 md:p-4 rounded-2xl shadow-sm">
+                    <img src="images/비코프인증 CGMP 국제화장품규격.jpg" alt="인증서 이미지" class="w-full rounded-xl">
+                    <p class="text-center mt-3 md:mt-4 font-bold text-sm md:text-base">B-Corp & CGMP 인증 획득</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 8: Brand Story & Social Value -->
+    <section class="py-16 md:py-24 px-5 md:px-6 bg-white overflow-hidden text-center md:text-left">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-8 md:gap-12">
+            <div class="w-full md:w-1/2">
+                <img src="images/제너럴바이오.jpg" alt="제너럴바이오 전경" class="rounded-2xl md:rounded-3xl shadow-xl w-full img-zoom">
+            </div>
+            <div class="w-full md:w-1/2">
+                <span class="text-sulfur-yellow font-bold mb-3 md:mb-4 block italic">Our Story</span>
+                <h2 class="text-2xl md:text-3xl font-bold mb-5 md:mb-6 leading-tight text-center md:text-left">세상을 치유하는 비누,<br>제너럴바이오가 만듭니다.</h2>
+                <p class="text-sm md:text-base text-gray-600 leading-relaxed italic mb-6 md:mb-8 text-center md:text-left">
+                    "에코어스노우 유황비누는 중증장애인의 일자리를 창출하고 사회적 가치를 나누기 위해 탄생했습니다. 정직한 원료와 선한 마음이 만나 피부와 세상을 동시에 맑게 합니다."
+                </p>
+                <div class="p-5 md:p-6 bg-amber-50 rounded-2xl text-left">
+                    <p class="text-sm font-bold">지쿱(GCOOP)의 약속</p>
+                    <p class="text-xs text-gray-500 mt-2">유해 성분 4無 원칙(방부제, 색소, 인공향, SLS 프리)을 철저히 지킵니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section (Bottom Buy Button) -->
+    <section class="py-16 md:py-24 px-5 md:px-6 bg-amber-100 text-center">
+        <div class="max-w-2xl mx-auto">
+            <h3 class="text-3xl md:text-4xl font-bold mb-4">온 가족 안심 패키지</h3>
+            <p class="text-gray-600 mb-8 font-bold text-sm md:text-base italic">CareCella Ecoer Snow Sulfur Soap 4EA</p>
+            <div class="bg-white p-8 md:p-12 rounded-3xl shadow-xl mb-10 md:mb-12">
+                <div class="flex flex-col md:flex-row items-center justify-center gap-2 md:gap-6 mb-4">
+                    <span class="text-gray-400 line-through text-xl md:text-2xl">29,000원</span>
+                    <span class="bg-red-500 text-white text-[10px] md:text-sm px-3 md:px-4 py-1 rounded-full font-bold">34% 할인</span>
+                    <span class="text-4xl md:text-5xl font-bold sulfur-yellow tracking-tighter mobile-text-tight">19,000원</span>
+                </div>
+                <a href="https://vcshop.gcoop.com/kr/nonMemberOrder?no=1134&signature=caeb5f037cfb5d9331126fd652a98bb21b3a36b6cfb816791054bbd190f965e1" target="_blank" class="inline-block w-full bg-sulfur text-white px-10 md:px-16 py-5 md:py-6 rounded-full text-xl md:text-2xl font-bold btn-glow transition-all hover:scale-105 active:scale-95 shadow-xl mt-6 md:mt-8">
+                    지금 바로 구매하기
+                </a>
+            </div>
+            <p class="text-xs md:text-sm text-gray-400 italic font-medium">피부 자극 테스트 완료 | 히말라야 유황 100ppm | 히알루론산 4,750ppm</p>
+        </div>
+    </section>
+
+    <!-- Extra Info Buttons Section -->
+    <section class="py-10 md:py-12 bg-white px-5 md:px-6 border-t border-gray-100">
+        <div class="max-w-5xl mx-auto">
+            <div class="flex flex-col sm:flex-row justify-center gap-3 md:gap-4 mb-8">
+                <button onclick="openTab('product-detail')" id="btn-product-detail" class="tab-btn w-full sm:w-auto px-6 md:px-8 py-3.5 rounded-full border-2 border-gray-200 font-bold text-gray-600 hover:border-yellow-400 transition-all text-sm md:text-base">
+                    제품상세보기
+                </button>
+                <button onclick="openTab('shipping-info')" id="btn-shipping-info" class="tab-btn w-full sm:w-auto px-6 md:px-8 py-3.5 rounded-full border-2 border-gray-200 font-bold text-gray-600 hover:border-yellow-400 transition-all text-sm md:text-base">
+                    배송교환반품
+                </button>
+            </div>
+
+            <div id="product-detail" class="tab-content" data-status="closed">
+                <img src="images/제품상세보기.jpg" alt="제품 상세 정보" class="w-full rounded-xl md:rounded-2xl shadow-lg border border-gray-100">
+            </div>
+            <div id="shipping-info" class="tab-content" data-status="closed">
+                <img src="images/배송교환반품.jpg" alt="배송 교환 반품 안내" class="w-full rounded-xl md:rounded-2xl shadow-lg border border-gray-100">
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 md:py-12 bg-gray-900 text-center text-gray-500 text-[10px] md:text-xs">
+        <p>© CareCella Ecoer Snow Sulfur Soap. All Rights Reserved.</p>
+        <p class="mt-2 text-gray-600">제조원: 제너럴바이오(주) | 본 상세페이지는 교육 및 홍보용 기획안입니다.</p>
+    </footer>
+
+    <script>
+        function openTab(tabId) {
+            const contents = document.querySelectorAll('.tab-content');
+            const buttons = document.querySelectorAll('.tab-btn');
+            const activeTab = document.getElementById(tabId);
+            const activeBtn = document.getElementById('btn-' + tabId);
+            
+            const isOpen = activeTab.getAttribute('data-status') === 'open';
+
+            // Reset all
+            contents.forEach(content => {
+                content.classList.remove('active');
+                content.setAttribute('data-status', 'closed');
+            });
+            buttons.forEach(btn => btn.classList.remove('active'));
+
+            if (!isOpen) {
+                activeTab.classList.add('active');
+                activeTab.setAttribute('data-status', 'open');
+                activeBtn.classList.add('active');
+                
+                // 자연스러운 스크롤 이동
+                const yOffset = -20; 
+                const y = activeTab.getBoundingClientRect().top + window.pageYOffset + yOffset;
+                window.scrollTo({top: y, behavior: 'smooth'});
+            }
+        }
+    </script>
+
+</body>
+</html>
